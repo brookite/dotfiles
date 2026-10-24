@@ -14,6 +14,8 @@ typescript-language-server
 mermaid
 ts-json-schema-generator
 @babel/core
+fast-xml-builder
+fast-xml-parser
 acorn
 webpack
 axios

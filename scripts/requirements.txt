@@ -6,6 +6,7 @@ json5
 markdownify
 reedsolo
 tree-sitter
+starlette
 pyjson5
 toon-format
 pyjwt

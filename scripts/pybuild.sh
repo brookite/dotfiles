@@ -80,7 +80,7 @@ $PYTHON_BIN -m pip install --upgrade -r requirements_console.txt
 
 # Установка ссылок
 ln -sf $PYTHON_BIN ~/.local/bin/python
-ln -sf $PYTHON_BIN ~/.local/bin/pip
+ln -sf $PIP_BIN ~/.local/bin/pip
 
 echo "Установка uv..."
 curl -LsSf https://astral.sh/uv/install.sh | sh

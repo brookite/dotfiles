@@ -9,6 +9,7 @@ json5
 msgspec
 markdownify
 pyjwt
+starlette
 aiosqlite
 sqlite-vec
 git-filter-repo
