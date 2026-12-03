@@ -1,0 +1,5 @@
+[analysis]
+return-type-inference = "always"
+
+[rules]
+possibly-unresolved-reference = "error"

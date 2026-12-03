@@ -7,12 +7,45 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "diff_view_style": "unified",
+  "context_servers": {
+    
+  },
+  "cli_default_open_behavior": "existing_window",
+  "agent_servers": {
+    "cursor": {
+      "type": "registry"
+    },
+    "claude-acp": {
+      "type": "registry"
+    },
+    "codex-acp": {
+      "type": "registry"
+    }
+  },
+  "project_panel": {
+    "dock": "left"
+  },
+  "collaboration_panel": {
+    "dock": "left"
+  },
+  "agent": {
+    "thinking_display": "always_collapsed",
+    "expand_terminal_card": false,
+    "expand_edit_card": false,
+    "dock": "right",
+    "favorite_models": [],
+    "model_parameters": []
+  },
+  "git_panel": {
+    "dock": "left"
+  },
+  "outline_panel": {
+    "dock": "right"
+  },
   "show_signature_help_after_edits": false,
   "colorize_brackets": false,
   "terminal": {
-    "shell": {
-      "program": "C:\\Program Files\\Git\\bin\\bash.exe",
-    },
     "detect_venv": {
       "on": {
         "directories": [".venv", "venv"],
@@ -38,9 +71,6 @@
     "Courier New",
     "monospace",
   ],
-  "file_types": {
-    "php": ["*.php"],
-  },
   "auto_indent_on_paste": true,
   "linked_edits": true,
   "wrap_guides": [100],
@@ -73,30 +103,43 @@
   },
   "inline_code_actions": false,
   "selection_highlight": true,
+  "indent_guides": {
+    "enabled": true,
+    "coloring": "indent_aware",
+  },
   "wsl_connections": [
     {
       "distro_name": "Debian",
       "user": "brookit",
-      "projects": [],
-    },
+      "projects": []
+    }
   ],
+  "show_wrap_guides": true,
   "languages": {
     "Python": {
-      "language_servers": [
-        // Enable ty and ruff,
-        // Other built-in servers (basedpyright, pyright, pylsp)
-        // are disabled by being omitted from this list.
-        "basedpyright",
-        "ruff"
-      ]
+      "language_servers": ["ty", "ruff"]
     }
   },
-  "show_wrap_guides": true,
   "lsp": {
+    "ty": {
+      "settings": {
+        "diagnosticMode": "workspace"
+      }
+    },
     "ruff": {
       "initialization_options": {
         "settings": {
           "configuration": "C:\\Users\\brookit\\AppData\\Roaming\\ruff\\ruff.toml",
+        },
+      },
+    },
+    "basedpyright": {
+      "settings": {
+        "analysis": {
+          "diagnosticMode": "workspace",
+          "typeCheckingMode": "recommended",
+          "inlayHints.callArgumentNames": true,
+          "inlayHints.variableTypes": true,
         },
       },
     },

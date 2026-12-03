@@ -12,6 +12,7 @@ typescript
 typescript-language-server
 mermaid
 ts-json-schema-generator
+add-mcp
 @babel/core
 acorn
 webpack
