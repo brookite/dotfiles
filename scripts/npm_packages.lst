@@ -9,9 +9,12 @@ vue
 electron
 markdown-it
 marked
+@colbymchenry/codegraph
 typescript
+add-mcp
 typescript-language-server
 mermaid
+knap
 ts-json-schema-generator
 @babel/core
 fast-xml-builder

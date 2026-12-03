@@ -100,6 +100,7 @@ yt-dlp[default]
 google-api-python-client
 aiohttp
 git+https://github.com/brookite/pyvcard
+git+https://github.com/brookite/moodle-quiz-python
 python-Levenshtein
 nuitka
 python-telegram-bot
@@ -208,6 +209,7 @@ fastapi-storages
 fastapi-limiter
 pydantic
 pydantic-graph
+pydantic-ai
 pydantic-settings
 uvicorn[standard]
 gunicorn

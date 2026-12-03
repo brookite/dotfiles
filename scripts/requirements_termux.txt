@@ -145,6 +145,7 @@ icecream
 websockets
 pyparsing
 git+https://github.com/brookite/pyvcard
+git+https://github.com/brookite/moodle-quiz-python
 vcard
 icalendar
 vobject
@@ -164,6 +165,7 @@ fastapi-storages
 fastapi-limiter
 pydantic
 pydantic-graph
+pydantic-ai
 pydantic-settings
 uvicorn[standard]
 whitenoise

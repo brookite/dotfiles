@@ -58,6 +58,7 @@ tomlkit
 pymediawiki
 deepdiff
 openai
+pymupdf
 bidict
 natsort
 pyexcel
@@ -162,6 +163,7 @@ websockets
 pyparsing
 pynput
 git+https://github.com/brookite/pyvcard
+git+https://github.com/brookite/moodle-quiz-python
 psycopg[binary]
 asyncpg
 pymongo
@@ -192,6 +194,7 @@ fastapi-storages
 fastapi-limiter
 pydantic
 pydantic-graph
+pydantic-ai
 pydantic-settings
 uvicorn[standard]
 whitenoise
