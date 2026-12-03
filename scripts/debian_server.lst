@@ -3,3 +3,4 @@ samba
 nginx
 nginx-extras
 libmysqlclient-dev
+openssh-server

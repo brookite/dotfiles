@@ -29,7 +29,6 @@ command-not-found
 man
 openssl
 libncurses-dev
-openssh-server
 openssh-client
 poppler-utils
 mc
@@ -96,17 +95,7 @@ libsqlite3-ext-icu
 libsqlite3-ext-csv
 curl
 python3-pip
-python3-numpy
-python3-matplotlib
-python3-lxml
-python3-pil
-python3-requests
-python3-markdown-it
-python3-mdit-py-plugins
-python3-markdown
-python3-scipy
-python3-venv
-python3-bs4
+python3-dev
 rclone
 rsync
 tree
